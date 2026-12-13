@@ -1,0 +1,20 @@
+{
+    "notes" : [
+        {"구성":["캐릭터 id","캐릭터 이름","구매 코스트", "능률", "일하는 장소"]}
+    ],
+    "Workers" : [
+
+        {"id": "worker_000", "name" :"플레이어",
+            "hireCost":0, "workSpeed" : 1.0, "station" : "gather"
+        },
+        {"id": "worker_001", "name" :"채집꾼",
+            "hireCost":100, "workSpeed" : 0.8, "station" : "gather"
+        },
+        {"id": "worker_002", "name" :"대장장이",
+            "hireCost":200, "workSpeed" : 1.0, "station" : "craft"
+        },
+        {"id": "worker_003", "name" :"상인",
+            "hireCost":400, "workSpeed" : 1.2, "station" : "sell"
+        }
+    ]
+}

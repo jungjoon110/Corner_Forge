@@ -1,0 +1,7 @@
+{
+    "item_Material":[
+        {"id" : "wood", "name" : "나무", "gatherLevel" : 0, "value":10},
+        {"id" : "iron", "name" : "철광석", "gatherLevel" : 1, "value":20},
+        {"id" : "mana", "name" : "마나석", "gatherLevel" : 2, "value":30}
+    ]
+}

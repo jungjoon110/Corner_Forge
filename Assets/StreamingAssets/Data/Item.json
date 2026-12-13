@@ -1,0 +1,32 @@
+{
+    "notes" : [
+        {"재료 값어치" :[{"wood" : 10, "iron" : 20, "mana" : 30}]}
+    ],
+    "items" : [
+
+        {"id": "weapon_001", "name" :"목검", "CraftLevel":0,
+            "costs": [{"id" : "wood", "amount":2}],
+            "craftTime" : 3.0, "sellPrice": 20
+        },
+        {"id": "weapon_002", "name" :"철검", "CraftLevel":1,
+            "costs": [{"id" : "wood", "amount":1},{"id" : "iron", "amount":3} ],
+            "craftTime" : 6.0, "sellPrice": 70
+        },
+        {"id": "weapon_003", "name" :"마검", "CraftLevel":2,
+            "costs": [{"id" : "mana", "amount":4},{"id" : "iron", "amount":1} ],
+            "craftTime" : 9.0, "sellPrice": 140
+        },
+        {"id": "etc_001", "name" :"나무 조각상", "CraftLevel":0,
+            "costs": [{"id" : "wood", "amount":3}],
+            "craftTime" : 3.5, "sellPrice": 30
+        },
+        {"id": "etc_002", "name" :"조각상", "CraftLevel":1,
+            "costs": [{"id" : "iron", "amount":3} ],
+            "craftTime" : 5.0, "sellPrice": 60
+        },
+        {"id": "etc_003", "name" :"고급 조각상", "CraftLevel":2,
+            "costs": [{"id": "wood","amount":1}, {"id" : "iron", "amount":3}, {"id" : "mana", "amount":3} ],
+            "craftTime" : 14.0, "sellPrice": 200
+        }
+    ]
+}

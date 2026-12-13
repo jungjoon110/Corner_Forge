@@ -1,0 +1,13 @@
+{
+    "notes" : [
+        {"구성" :["강화 종류", "강화명", "레벨별 강화 비용", "0레벨 효과", "레벨별 강화 수치", "메모"]}
+    ],
+    "upgrade" : [
+        { "type": "BagSize",     "name": "가방 확장", "costs": [20, 40, 80, 150, 250, 400, 600, 900, 1300, 1800],"baseValue": 10, "valuePerLevel": 5},
+        { "type": "GatherLevel", "name": "채집 숙련", "costs": [60, 250] },
+        { "type": "CraftLevel",  "name": "제작 숙련", "costs": [60, 300] },
+        { "type": "SellBonus",   "name": "상술",     "costs": [60, 120, 200, 350, 550, 800, 1100, 1500, 2000, 2800],"baseValue": 0,  "valuePerLevel": 0.1 },
+        { "type": "WorkSpeed",   "name": "작업 속도", "costs": [80, 160, 280, 450, 700, 1000, 1400, 1900, 2600, 3500],   "baseValue": 0,  "valuePerLevel": 0.15 },
+        { "type": "Autonomy",    "name": "자율 행동", "costs": [300]}
+    ]
+}
