@@ -72,27 +72,19 @@ public class GameManager : MonoBehaviour
     void LoadData()
     {
         List<string> errors = new List<string>();     // 빨간 줄로 띄울 내용
-        List<string> warnings = new List<string>();   // 노란 줄로 띄울 내용
 
         // 폴더 위치: Assets/StreamingAssets/Data
         string folder = Path.Combine(Application.streamingAssetsPath, dataFolder);
 
         data = new GameData();
         data.Load(folder, errors);
-        data.Validate(errors, warnings);
 
         for (int i = 0; i < errors.Count; i++)
         {
             Debug.LogError("[데이터] " + errors[i]);
         }
-        for (int i = 0; i < warnings.Count; i++)
-        {
-            Debug.LogWarning("[데이터] " + warnings[i]);
-        }
 
-        Debug.Log("[데이터] 읽기 완료 - 아이템 " + data.items.Count + "개, 재료 " + data.materials.Count +
-                  "개, 일꾼 " + data.workers.Count + "명, 강화 " + data.upgrades.Count +
-                  "개 / 에러 " + errors.Count + ", 경고 " + warnings.Count);
+        
     }
 
     // ─────────────────────────────────
